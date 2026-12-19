@@ -1,6 +1,6 @@
 # frog-host-setup
 
-`frog-host-setup` is the small, auditable host-preparation tool used by Frog. It
+`frog-host-setup` is the small, auditable host-preparation tool used by [Frog](https://usefrog.app). It
 installs and verifies standard OpenSSH, Mosh, and tmux prerequisites without
 changing SSH policy, shell startup files, or tmux configuration.
 
@@ -43,5 +43,12 @@ remains an explicit operating-system administration decision.
 bash -n bin/frog-host-setup tests/run.sh
 ./tests/run.sh
 ```
+
+## Related
+
+- **[Frog](https://usefrog.app)** — Run Claude Code, Codex, Gemini CLI, OpenCode, and any CLI coding agent on your own machine over standard SSH, and stay in control from iOS, Android, or the browser ([host setup docs](https://usefrog.app/docs/hosts)).
+- **[`frog-hq/frog-releases`](https://github.com/frog-hq/frog-releases)** — Signed `frog` CLI and host releases (`curl -fsSL https://usefrog.app/install | sh`).
+- **[`frog-hq/frog-token-usage`](https://github.com/frog-hq/frog-token-usage)** — Local-first hourly token usage and API list-price cost accounting for AI coding agents.
+- **[`frog-hq/frog-token-limits`](https://github.com/frog-hq/frog-token-limits)** — Read-only rate-limit, quota-window, reset-timer, and gateway probe for AI coding agents.
 
 This project is dual-licensed under Apache-2.0 or MIT, at your option.
